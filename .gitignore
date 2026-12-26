@@ -11,3 +11,16 @@ Thumbs.db
 !.env.example
 .idea/
 .vscode/
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+screenshots/
+shots/
+qa_*.png
+test-results/
+playwright-report/
+qa_*.csv
+qa_*.xlsx
+!public/
+!src/assets/
